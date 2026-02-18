@@ -1,0 +1,12 @@
+# Ignore virtual environment
+aarchi/
+venv/
+Lib/
+Scripts/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
